@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --color-honey: #c98a3b;
+  --color-honey-deep: #9c6424;
+  --color-sand: #e8dcc8;
+  --color-cream: #faf6ef;
+  --color-shell: #f3ead9;
+  --color-ink: #2a1f14;
+  --color-ink-soft: #5d4e3c;
+
+  --font-display: var(--font-cormorant), "Georgia", serif;
+  --font-sans: var(--font-inter), "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: var(--color-honey);
+  color: var(--color-cream);
+}
+
+/* Visible, on-brand focus rings everywhere. */
+:focus-visible {
+  outline: 2px solid var(--color-honey-deep);
+  outline-offset: 2px;
+}
+
+/* Understated uppercase label treatment used across the site. */
+.eyebrow {
+  font-size: 0.6875rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+/* Thin horizontal rule in brand ink. */
+.rule {
+  border-top: 1px solid color-mix(in srgb, var(--color-ink) 15%, transparent);
+}
+
+/* Native accordion marker styling for the size guide. */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details[open] .accordion-icon {
+  transform: rotate(45deg);
+}
+.accordion-icon {
+  transition: transform 150ms ease;
+}
