@@ -7,6 +7,7 @@
  * local /checkout demo page instead of a Shopify checkoutUrl.
  */
 
+import { gradientFor } from "./colorways";
 import { getMockProduct, getMockProducts } from "./mock-data";
 import type {
   Money,
@@ -150,11 +151,23 @@ const PRODUCT_FRAGMENT = /* GraphQL */ `
 `;
 
 function reshapeProduct(raw: RawProduct): Product {
-  const images: ProductImage[] = raw.images.edges.map(({ node }, index) => ({
+  let images: ProductImage[] = raw.images.edges.map(({ node }, index) => ({
     id: node.id ?? `${raw.handle}-image-${index}`,
     url: node.url,
     altText: node.altText ?? raw.title,
   }));
+
+  // Until product photography exists, fall back to the brand's colorway
+  // gradients so live products never render an empty image frame.
+  if (images.length === 0) {
+    const colorways =
+      raw.options.find((o) => o.name.toLowerCase() === "colorway")?.values ?? [];
+    images = (colorways.length > 0 ? colorways : ["Honey"]).map((colorway) => ({
+      id: `${raw.handle}-${colorway.toLowerCase()}-gradient`,
+      altText: `${raw.title} in ${colorway}`,
+      gradient: gradientFor(colorway),
+    }));
+  }
 
   const variants: ProductVariant[] = raw.variants.edges.map(
     ({ node }) => node,

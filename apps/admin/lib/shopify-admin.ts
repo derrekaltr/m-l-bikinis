@@ -14,30 +14,74 @@ const API_VERSION = "2025-01";
 
 export interface ShopifyConfig {
   domain: string;
-  token: string;
+  /** Static admin token (legacy custom apps). */
+  token?: string;
+  /** Dev Dashboard app credentials — tokens are minted via the client credentials grant. */
+  clientId?: string;
+  clientSecret?: string;
 }
 
 export function getShopifyConfig(): ShopifyConfig | null {
   const domain = process.env.SHOPIFY_STORE_DOMAIN;
   const token = process.env.SHOPIFY_ADMIN_ACCESS_TOKEN;
-  if (!domain || !token) return null;
-  return { domain, token };
+  const clientId = process.env.SHOPIFY_CLIENT_ID;
+  const clientSecret = process.env.SHOPIFY_CLIENT_SECRET;
+  if (!domain) return null;
+  if (!token && !(clientId && clientSecret)) return null;
+  return { domain, token, clientId, clientSecret };
 }
 
 export function isShopifyConfigured(): boolean {
   return getShopifyConfig() !== null;
 }
 
+// Client-credentials tokens last 24h; cache on globalThis so every route
+// handler and server action shares one token, refreshed 5 minutes early.
+interface CachedToken {
+  token: string;
+  expiresAt: number;
+}
+
+const tokenCache = globalThis as unknown as { __melAdminToken?: CachedToken };
+
+async function getAccessToken(config: ShopifyConfig): Promise<string> {
+  if (config.token) return config.token;
+  const cached = tokenCache.__melAdminToken;
+  if (cached && cached.expiresAt > Date.now()) return cached.token;
+  const res = await fetch(`https://${config.domain}/admin/oauth/access_token`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      grant_type: "client_credentials",
+      client_id: config.clientId,
+      client_secret: config.clientSecret,
+    }),
+    cache: "no-store",
+  });
+  if (!res.ok) {
+    throw new Error(`Shopify token mint failed (HTTP ${res.status}): ${await res.text()}`);
+  }
+  const json = (await res.json()) as { access_token: string; expires_in: number };
+  tokenCache.__melAdminToken = {
+    token: json.access_token,
+    expiresAt: Date.now() + (json.expires_in - 300) * 1000,
+  };
+  return json.access_token;
+}
+
 async function shopifyGraphql<T>(query: string, variables?: Record<string, unknown>): Promise<T> {
   const config = getShopifyConfig();
   if (!config) {
-    throw new Error("Shopify is not configured (set SHOPIFY_STORE_DOMAIN and SHOPIFY_ADMIN_ACCESS_TOKEN)");
+    throw new Error(
+      "Shopify is not configured (set SHOPIFY_STORE_DOMAIN plus SHOPIFY_ADMIN_ACCESS_TOKEN or SHOPIFY_CLIENT_ID/SHOPIFY_CLIENT_SECRET)",
+    );
   }
+  const accessToken = await getAccessToken(config);
   const res = await fetch(`https://${config.domain}/admin/api/${API_VERSION}/graphql.json`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
-      "X-Shopify-Access-Token": config.token,
+      "X-Shopify-Access-Token": accessToken,
     },
     body: JSON.stringify({ query, variables }),
     cache: "no-store",
