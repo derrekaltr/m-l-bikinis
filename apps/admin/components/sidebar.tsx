@@ -24,7 +24,7 @@ export function Sidebar() {
       <div className="px-5 pb-4 pt-6">
         <Link href="/" className="block">
           <span className="text-2xl font-semibold tracking-tight">
-            mèl<span className="text-honey">.</span>
+            Melly Girls<span className="text-honey">.</span>
           </span>
           <span className="mt-0.5 block text-[11px] font-medium uppercase tracking-[0.18em] text-ink-soft">
             Operations

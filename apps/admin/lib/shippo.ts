@@ -14,9 +14,9 @@ export function isShippoConfigured(): boolean {
   return getShippoConfig() !== null;
 }
 
-// Ship-from: mèl's warehouse / studio. Update when the fulfillment location moves.
+// Ship-from: Melly Girls's warehouse / studio. Update when the fulfillment location moves.
 const SHIP_FROM = {
-  name: "mèl Swim — Fulfillment",
+  name: "Melly Girls Swim — Fulfillment",
   street1: "214 NW 25th St",
   city: "Miami",
   state: "FL",

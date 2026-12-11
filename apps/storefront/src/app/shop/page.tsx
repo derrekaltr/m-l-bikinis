@@ -8,7 +8,7 @@ import { colorwaysOf } from "@/lib/types";
 export const metadata: Metadata = {
   title: "Shop",
   description:
-    "The full mèl drop — bikini sets, tops and one-pieces in the honey palette, sizes XS to XL.",
+    "The full Melly Girls drop — bikini sets, tops and one-pieces in the honey palette, sizes XS to XL.",
 };
 
 export default async function ShopPage({

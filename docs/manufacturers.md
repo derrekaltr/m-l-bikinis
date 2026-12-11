@@ -1,4 +1,4 @@
-# mèl — Vetted Swimwear Manufacturer Shortlist (v1)
+# Melly Girls — Vetted Swimwear Manufacturer Shortlist (v1)
 
 **Prepared:** 2026-12-11 · **Budget:** $3,000–$10,000 total (samples + first run) · **Target:** 2–4 styles × 2–3 colorways, XS–XL, mid-to-premium DTC tier (Nava Beachwear / Triangl comparable) · **Fabric bar:** recycled nylon/spandex tricot (Carvico Vita, Repreve, or equivalent), double-lined, flatlock/zigzag construction, removable pads, quality hardware.
 
@@ -184,7 +184,7 @@ All quantities **(est.)** — recompute from written quotes. At $3k, the realist
 > We can share our tech pack and colorway sheet on request. Thank you — looking forward to your reply.
 >
 > Best regards,
-> [Founder name], Founder — mèl
+> [Founder name], Founder — Melly Girls
 > [email] · [website/Instagram]
 
 ---

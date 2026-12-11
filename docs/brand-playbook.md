@@ -1,8 +1,8 @@
-# mèl Brand Playbook — Nava Beachwear Teardown & US Adaptation
+# Melly Girls Brand Playbook — Nava Beachwear Teardown & US Adaptation
 
-**Prepared:** 2026-12-11 · **Subject:** Nava Beachwear ([navabeachwear.com](https://navabeachwear.com/) / [navabeachwear.com.br](https://www.navabeachwear.com.br/)) · **Objective:** Decision-ready playbook for launching "mèl," a US-market bikini brand adapting Nava's model.
+**Prepared:** 2026-12-11 · **Subject:** Nava Beachwear ([navabeachwear.com](https://navabeachwear.com/) / [navabeachwear.com.br](https://www.navabeachwear.com.br/)) · **Objective:** Decision-ready playbook for launching "Melly Girls," a US-market bikini brand adapting Nava's model.
 
-**Brand identity (confirmed 2026-12-11).** The name is **mèl** — grave accent, always lowercase, set in a serif wordmark. Pronounced "mehl," like the Mel in Melanie. Positioning cues: intimate and understated, Mediterranean-inspired, effortlessly feminine. All brand copy, UI, and assets use the lowercase form.
+**Brand identity (confirmed 2026-12-11, superseding earlier "mèl" naming).** The brand is **Melly Girls**, built around Brazilian influencer **Mel Noleto** — her name, her face, her audience. "Melly girls are for everybody" is the community identity: the customer *is* a Melly girl. This flips the biggest gap in the original plan: like Nava Beachwear with Nathalia Valente, Melly Girls now has an influencer-founder engine rather than needing a substitute for one — the founder-diary, styles-named-after-women, and drop mechanics in this playbook apply directly. Positioning cues retained: shapewear-grade fit ("Brazilian wear"), intimate, effortlessly feminine, luxurious shimmer ("majestic glitter, not cheap — glitter reflects every color") layered on the honey palette. The "Mel = honey in Portuguese" story still underwrites the palette.
 
 **Verification notes up front.** Nava's websites were analyzed directly and are the most reliable source here. Instagram is inaccessible to automated tools; the TikTok profile page (@nava.beachwear) returned no content to automated fetching, so the ~210K TikTok follower figure is the client-provided number and content-format observations in Section 4 are partially inferred and labeled as such. Founder follower counts come from third-party trackers and vary between sources. All estimates are marked **(estimate)**.
 
@@ -24,7 +24,7 @@
 
 **Size range is narrow:** P–GG (BR) / S–XL with a single XXL item (PT shop filter). The brand's own virtual fitting room warns the **cut runs small** ([Provador Virtual](https://www.navabeachwear.com.br/provador-virtual/)). This is not an inclusivity-led brand.
 
-**What mèl should do**
+**What Melly Girls should do**
 - Launch with **ONE hero silhouette in 8–12 colorways** plus one print, not 5 silhouettes in 3 colors. Depth-in-color is the Nava engine: it makes restock drops, colorway votes, and "which color are you" content trivially repeatable.
 - Copy the **set-with-split-sizes** mechanic (one price, choose top size + bottom size). Shopify handles this with bundle apps or linked variants.
 - Name silhouettes after real women connected to the brand (founder, first models, first creators) — it converts product pages into relationship content.
@@ -43,8 +43,8 @@
 
 **No separates pricing, no tiering** — a single price point across the entire bikini line. Caps are the only second category (prices not visible).
 
-**What mèl should do**
-- Adopt **one flat, memorable set price** for the core line (see Section 6 for the US number). A single price point is rare among US competitors and is itself a marketing message ("every mèl set is $X").
+**What Melly Girls should do**
+- Adopt **one flat, memorable set price** for the core line (see Section 6 for the US number). A single price point is rare among US competitors and is itself a marketing message ("every Melly Girls set is $X").
 - Keep installment logic: Shop Pay/Klarna/Afterpay quad-split replaces Brazil's "2× sem juros."
 - Use **genuine** scarcity (actual limited colorway runs, numbered drops) rather than fake "last piece" banners — US consumers and FTC are less forgiving of the dark-pattern version.
 - Do NOT copy the permanent 45→25 strikethrough. In the US, perpetual fake-anchor pricing invites both brand erosion and legal risk (fictitious former price claims). Instead: full price at launch, one planned sellout, then waitlist.
@@ -62,12 +62,12 @@
 
 **The founder-as-influencer model.** Nathalia Valente is the brand: she's listed as CEO of @nava.beachwear and @navafitwear with roughly **14.4M Instagram followers** per [Modash](https://www.modash.io/find-influencers/instagram/nathaliavalente) and [HypeAuditor](https://hypeauditor.com/instagram/nathaliavalente/) (other trackers show 5.8–10.7M — [Favikon](https://app.favikon.com/public/profile/nathalia-valente-6422abbedf56f86e577f3820/), [Socialveins](https://socialveins.com/influencer/instagram/nathaliavalente) — so treat exact counts cautiously; Favikon estimates **27.8M+ combined reach**). The hero silhouette carries her name (Nathy), the brand name is derived from hers (NAthalia VAlente → NAVA), she fronts campaigns, and she has already extended the playbook into a second brand (**Nava Fitwear**, activewear). Modash logs ~200 sponsored posts for 78 brands on her account since April 2025 — she monetizes her audience both ways.
 
-**What mèl should do**
+**What Melly Girls should do**
 - Steal the **fit-first, spec-level copy**: adjustable at four points, no ties, stays-on-during-sport, firm against the skin. This is unusually concrete versus US competitors' vibe-only copy and it pre-answers the #1 swim objection (fit anxiety).
 - Make "handmade / small-batch, cut for a golden tan line" the brand layer; make precise adjustability the product layer.
 - Translate "As gostosas usam" energy into English without the crudeness: "**Worn by the golden girls**" / "**In their honey era**" — confident, warm, sun-lit, matching the honey identity.
-- Do NOT copy the body-exclusive sizing posture. Nava gets away with it via Brazilian beach culture + a mega-influencer; a cold-start US brand will get punished. Launch XS–XL minimum with split sizing, add XXL fast, and show 2–3 body types per colorway. This is also mèl's cleanest differentiation wedge against Triangl-style brands.
-- Since there is no influencer founder: build a **"faces of mèl"** collective (Section 6) and name styles after them — distribute the founder-equity mechanic across several creators instead of one.
+- Do NOT copy the body-exclusive sizing posture. Nava gets away with it via Brazilian beach culture + a mega-influencer; a cold-start US brand will get punished. Launch XS–XL minimum with split sizing, add XXL fast, and show 2–3 body types per colorway. This is also Melly Girls's cleanest differentiation wedge against Triangl-style brands.
+- Since there is no influencer founder: build a **"faces of Melly Girls"** collective (Section 6) and name styles after them — distribute the founder-equity mechanic across several creators instead of one.
 
 ---
 
@@ -83,7 +83,7 @@
 
 **What could not be verified:** exact TikTok posting cadence and format mix (try-on vs. BTS). Given the category and the assets they visibly have (founder, models, store), the format mix almost certainly centers on try-on/fit content and founder-led videos **(estimate)**.
 
-**What mèl should do**
+**What Melly Girls should do**
 - Run a **drop calendar, not a season**: 2–4 colorways every 3–4 weeks, each drop small enough to sell out honestly, each sellout becoming content ("Honey is gone — Amber lands Friday").
 - TikTok-first format stack (3–5 posts/week minimum): (1) try-on + the four-point adjustment demo — Nava's fit story is inherently demonstrable on video; (2) split-sizing education ("top M, bottom L — yes, you can"); (3) colorway reveals/votes; (4) sewing/small-batch BTS to substantiate the handmade claim; (5) creator try-ons reposted.
 - Stand up email + SMS where Nava uses WhatsApp; use waitlists per colorway as the list-builder.
@@ -95,26 +95,26 @@
 
 **Copy these:**
 1. **Color-first navigation** (Light / Vibrant / Prints) instead of garment-type navigation — works when you have one silhouette ([navabeachwear.com](https://navabeachwear.com/)).
-2. **"Provador Virtual"** — a measurement-based size finder with an honest "runs small" warning and a WhatsApp escalation path ([provador-virtual](https://www.navabeachwear.com.br/provador-virtual/)). For mèl: a 3-question size quiz (band/bust, hip, coverage preference) returning split sizes.
+2. **"Provador Virtual"** — a measurement-based size finder with an honest "runs small" warning and a WhatsApp escalation path ([provador-virtual](https://www.navabeachwear.com.br/provador-virtual/)). For Melly Girls: a 3-question size quiz (band/bust, hip, coverage preference) returning split sizes.
 3. **Split-size selectors inside a single set product** ([product page](https://www.navabeachwear.com.br/produtos/conjunto-nathy-pink-sem-bojo/)).
 4. **Best-sellers + social-proof gallery on the homepage** ("Mais Vendidos," influencer gallery).
 5. **Installments + free-shipping badging at the product level** (US equivalent: Shop Pay/Afterpay messaging next to price).
-6. **Limited-edition accessory drop** (the Nava cap) as a low-cost merch/identity item — a mèl honey-yellow cap or scrunchie is cheap brand surface area.
+6. **Limited-edition accessory drop** (the Nava cap) as a low-cost merch/identity item — a Melly Girls honey-yellow cap or scrunchie is cheap brand surface area.
 7. Concrete, spec-like fit bullets in the product description (adjustment points, fabric, lining).
 
 **Do NOT copy (observed weaknesses):**
-- **Zero reviews anywhere** on either site — a huge conversion gap mèl can beat from day one (Loox/Okendo with photo reviews + size-worn data).
+- **Zero reviews anywhere** on either site — a huge conversion gap Melly Girls can beat from day one (Loox/Okendo with photo reviews + size-worn data).
 - **Single product photo ("1/1")** and "images merely illustrative" disclaimers; contradictory copy (a product titled "sem Bojo" whose spec list says "Com bojo" — [Nathy Nude page](https://navabeachwear.com/produto/conjunto-nathy-nude-sem-bojo/)); placeholder R$0,00 prices and a broken shipping calculator on the BR homepage.
 - **No size chart with measurements** on PT product pages; no "model wears size M / height" references anywhere — table stakes for US swim.
 - **Returns-only, no-exchange policy** ([BR product page](https://www.navabeachwear.com.br/produtos/conjunto-cris-preto-sem-bojo/)) — fit-risk categories need easy exchanges in the US.
 - Fake "last piece!" scarcity contradicted by their own stock data.
 
-**What mèl should do**
+**What Melly Girls should do**
 - Ship the PDP checklist Nava skipped: 5+ photos per colorway incl. 2 body types, "model is 5'7", wears top S / bottom M," full measurement chart, photo reviews, 30-day exchange-first policy, and the size quiz. Match their strengths (split sizes, color nav, installment badging) and beat their gaps — this is the fastest way to out-convert the playbook you're copying.
 
 ---
 
-## 6. US Adaptation for mèl
+## 6. US Adaptation for Melly Girls
 
 ### Pricing benchmark (verified from retail listings, Dec 2026; full-price unless noted)
 
@@ -128,42 +128,42 @@
 
 Nava's own economics for reference: BR flat ~US$33/set **(estimate at current FX)**; PT €25 promo / €45 list (~US$27–49).
 
-### Recommended mèl pricing
-- **Core set: flat $98** ("every mèl set is $98"). Rationale: Nava's single-price-point simplicity, positioned just under Triangl's $119 sets and well under Frankies/Montce, but far enough above Cupshe/Shein territory to support the handmade/small-batch story. At a $98 retail with US small-batch or Colombian/Brazilian manufacturing, landed COGS of $18–28 supports healthy DTC margin **(estimate)**.
+### Recommended Melly Girls pricing
+- **Core set: flat $98** ("every Melly Girls set is $98"). Rationale: Nava's single-price-point simplicity, positioned just under Triangl's $119 sets and well under Frankies/Montce, but far enough above Cupshe/Shein territory to support the handmade/small-batch story. At a $98 retail with US small-batch or Colombian/Brazilian manufacturing, landed COGS of $18–28 supports healthy DTC margin **(estimate)**.
 - Separates (phase 2): top $54 / bottom $48 — priced so the $98 set reads as a bundle saving.
 - Limited-edition print drops: $110–120 to create a premium rung without breaking the flat-price story.
 - Launch promo: founding-list early access, not a % discount. Avoid the permanent strikethrough.
 
 ### Steal vs. differentiate
 
-| Steal from Nava | Differentiate for mèl |
+| Steal from Nava | Differentiate for Melly Girls |
 |---|---|
 | One hero silhouette × many colorways; color-first nav | **Honey/golden warm identity**: amber-to-cream palette, honeycomb signature print, gold hardware sliders, honey-drip motifs on packaging |
 | Set pricing with split top/bottom sizes | **Size-inclusive from day one** (XS–XL+, multiple body types in every colorway) — Nava's biggest blind spot |
 | Spec-level fit copy (4 adjustment points, no ties, stays on) | **Padded/removable-pad option** alongside the signature unpadded "tan-line" cut |
 | Small drops, honest sellouts, waitlists | **Reviews + photo UGC + easy exchanges** — Nava has none of this |
-| Styles named after real women; influencer gallery | Distributed "faces of mèl" collective instead of a single mega-founder |
+| Styles named after real women; influencer gallery | Distributed "faces of Melly Girls" collective instead of a single mega-founder |
 | Limited-edition accessory (cap) | Honey-themed merch: claw clip, towel, SPF lip honey collab potential |
 | Handmade/limited-run brand story | Substantiate it visibly (BTS sewing content, batch numbers) — don't just claim it in a meta tag |
 
 ### Launch content strategy without an influencer founder
-Nava's engine is a 14M-follower founder; mèl must synthesize reach:
+Nava's engine is a 14M-follower founder; Melly Girls must synthesize reach:
 1. **Months 0–2 (pre-launch):** build @mel.swim TikTok as a "building a bikini brand from scratch" founder diary — factory visits, fit trials, colorway votes. Founder-led BTS converts even with zero prior audience; the build-in-public format is the cold-start substitute for fame.
 2. **Seeding:** gift 50–100 micro creators (10K–100K, warm-aesthetic niches: golden-hour photography, Latina/Brazilian-American beach culture, Pilates/beach sport) with both sizes of their split fit — the split-size mechanic itself is seedable content.
-3. **Faces of mèl:** sign 3–5 creators (50K–500K) to ambassador deals; **name the first silhouettes/colorways after them** (the Nava mechanic, distributed). Give them affiliate codes and real input on colorways so the "her bikini" story is true.
+3. **Faces of Melly Girls:** sign 3–5 creators (50K–500K) to ambassador deals; **name the first silhouettes/colorways after them** (the Nava mechanic, distributed). Give them affiliate codes and real input on colorways so the "her bikini" story is true.
 4. **Launch:** one drop, genuinely limited (e.g., 300 sets), waitlist-gated; sellout becomes the first proof point. TikTok Shop on from day one (swim try-on converts there), Spark Ads on the top 3 seeded videos.
 5. **Cadence:** 1 colorway drop/month, 1 ambassador style/quarter; repost all UGC; photo-review incentive ($10 credit) to build the social proof moat Nava lacks.
 
-### What mèl should do (section rollup)
+### What Melly Girls should do (section rollup)
 Price flat at $98/set, manufacture small-batch to make "handmade, perfect fit" true, copy Nava's silhouette-depth and split-size mechanics, invert their weaknesses (inclusivity, reviews, exchanges, PDP depth), and replace the mega-founder with a build-in-public founder diary plus a named-creator collective.
 
 ---
 
 ## 7. Name, Domain & Handle Strategy
 
-**Caveats first:** availability below was **not formally checked** (no registrar/USPTO lookups performed) — these are naming patterns and candidates, not clearances. Do not purchase without a trademark search; "Mel/mèl" is a common personal name, so clearance risk is real but no direct **bikini-brand** conflict surfaced in searches (closest neighbors: luxury brand [Melissa Odabash](https://us.odabash.com/pages/about-us) and a Maygel Coronel style called "Melo" — both distinct; [search results](https://purewow.com/fashion/best-swimwear-brands)).
+**Caveats first:** availability below was **not formally checked** (no registrar/USPTO lookups performed) — these are naming patterns and candidates, not clearances. Do not purchase without a trademark search; "Mel/Melly Girls" is a common personal name, so clearance risk is real but no direct **bikini-brand** conflict surfaced in searches (closest neighbors: luxury brand [Melissa Odabash](https://us.odabash.com/pages/about-us) and a Maygel Coronel style called "Melo" — both distinct; [search results](https://purewow.com/fashion/best-swimwear-brands)).
 
-**Diacritic rule:** "mèl" with the accent is a display-layer asset only (logo, packaging, social display names). Domains and handles must work accentless — pick a two-word compound so "mel" stays ownable:
+**Diacritic rule:** "Melly Girls" with the accent is a display-layer asset only (logo, packaging, social display names). Domains and handles must work accentless — pick a two-word compound so "mel" stays ownable:
 
 | Pattern | Domain candidates | Handle candidates |
 |---|---|---|
@@ -173,9 +173,9 @@ Price flat at $98/set, manufacture small-batch to make "handmade, perfect fit" t
 | Honey tie-in (strongest differentiation) | **melhoney.com**, melbyhoney.com, honeybymel.com | **@mel.honey**, @melhoneyswim |
 | Geographic | melswim.us, melswimusa.com | @melswimusa |
 
-**Recommendation:** primary = **melswim.com + @mel.swim** (matching, short, category-clear; mirrors Nava's handle pattern @nava.beachwear). Fallback if taken: **melhoney.com / @mel.honey** — arguably better long-term because it encodes the brand story and is far less likely to be squatted. Register the .com, .us, and .shop variants of whichever wins, keep TikTok/IG/Pinterest handles identical, and file a USPTO search on "mèl" in class 25 before spending on packaging.
+**Recommendation:** primary = **melswim.com + @mel.swim** (matching, short, category-clear; mirrors Nava's handle pattern @nava.beachwear). Fallback if taken: **melhoney.com / @mel.honey** — arguably better long-term because it encodes the brand story and is far less likely to be squatted. Register the .com, .us, and .shop variants of whichever wins, keep TikTok/IG/Pinterest handles identical, and file a USPTO search on "Melly Girls" in class 25 before spending on packaging.
 
-**What mèl should do:** run real-time availability checks on melswim.com, melhoney.com, @mel.swim, and @mel.honey this week; commission a class 25 trademark screen; lock identical handles across TikTok/IG/Pinterest/YouTube before any public teaser.
+**What Melly Girls should do:** run real-time availability checks on melswim.com, melhoney.com, @mel.swim, and @mel.honey this week; commission a class 25 trademark screen; lock identical handles across TikTok/IG/Pinterest/YouTube before any public teaser.
 
 ---
 

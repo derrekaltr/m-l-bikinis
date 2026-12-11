@@ -10,10 +10,10 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "mèl Admin",
-    template: "%s · mèl Admin",
+    default: "Melly Girls Admin",
+    template: "%s · Melly Girls Admin",
   },
-  description: "Operations admin for mèl swimwear — orders, fulfillment, inventory, customers.",
+  description: "Operations admin for Melly Girls swimwear — orders, fulfillment, inventory, customers.",
   robots: { index: false, follow: false },
 };
 

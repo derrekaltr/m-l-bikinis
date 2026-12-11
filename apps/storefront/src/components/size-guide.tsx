@@ -11,7 +11,7 @@ export function SizeGuideTable() {
     <div className="overflow-x-auto">
       <table className="w-full min-w-[26rem] border-collapse text-left text-sm">
         <caption className="sr-only">
-          mèl size guide: body measurements in inches for sizes XS through XL
+          Melly Girls size guide: body measurements in inches for sizes XS through XL
         </caption>
         <thead>
           <tr className="rule">

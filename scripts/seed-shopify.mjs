@@ -1,4 +1,4 @@
-// Seeds the mèl launch catalog into Shopify and verifies Storefront API
+// Seeds the Melly Girls launch catalog into Shopify and verifies Storefront API
 // visibility. Reads credentials from apps/admin/.env.local (client
 // credentials) and apps/storefront/.env.local (storefront token).
 // Usage: node scripts/seed-shopify.mjs
@@ -49,9 +49,9 @@ const SIZES = ["XS", "S", "M", "L", "XL"];
 
 const PRODUCTS = [
   { handle: "the-sofia-set", title: "The Sofia Set", price: 84, colorways: ["Honey", "Cacao"], tags: ["set", "featured"], soldOut: ["Cacao/XS"],
-    description: "Our signature two-piece: a fixed triangle top with hand-finished seams and a tie-side brief that sits exactly where you knot it. Cut from double-lined, crinkle-free matte lycra that holds its shape in and out of the water. The set that started mèl — drafted eleven times before we let it leave the studio." },
+    description: "Our signature two-piece: a fixed triangle top with hand-finished seams and a tie-side brief that sits exactly where you knot it. Cut from double-lined, crinkle-free matte lycra that holds its shape in and out of the water. The set that started Melly Girls — drafted eleven times before we let it leave the studio." },
   { handle: "the-luna-top", title: "The Luna Top", price: 64, colorways: ["Shell", "Honey"], tags: ["top"], soldOut: [],
-    description: "A balconette-inspired swim top with a soft underwire channel and wide-set straps, built for women who want real structure at the beach. The band is cut on the cross-grain so it anchors without digging. Pairs with any mèl bottom — we drafted it to mix." },
+    description: "A balconette-inspired swim top with a soft underwire channel and wide-set straps, built for women who want real structure at the beach. The band is cut on the cross-grain so it anchors without digging. Pairs with any Melly Girls bottom — we drafted it to mix." },
   { handle: "the-amelie-set", title: "The Amélie Set", price: 88, colorways: ["Terracotta", "Sand"], tags: ["set", "featured"], soldOut: ["Sand/XL"],
     description: "A square-neck longline top with a high-rise, leg-lengthening bottom. The Amélie is our most architectural set — clean lines, hidden shelf support, and a rise that hits at the narrowest point of the waist on every size, because we grade the rise, not just the width." },
   { handle: "the-dourada-one-piece", title: "The Dourada One-Piece", price: 88, colorways: ["Honey", "Espresso"], tags: ["one-piece", "featured"], soldOut: [],
@@ -107,7 +107,7 @@ async function main() {
       descriptionHtml: `<p>${p.description}</p>`,
       status: "ACTIVE",
       tags: p.tags,
-      vendor: "mèl",
+      vendor: "Melly Girls",
       productType: p.tags.includes("one-piece") ? "One-Piece" : p.tags.includes("top") ? "Top" : "Bikini Set",
       productOptions: [
         { name: "Colorway", values: p.colorways.map((c) => ({ name: c })) },

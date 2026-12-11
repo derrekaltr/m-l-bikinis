@@ -30,7 +30,7 @@ export default async function DashboardPage() {
     <>
       <PageHeader
         title="Dashboard"
-        subtitle="Today at mèl — orders, revenue, and stock at a glance."
+        subtitle="Today at Melly Girls — orders, revenue, and stock at a glance."
       />
 
       <div className="grid grid-cols-2 gap-3 lg:grid-cols-4">

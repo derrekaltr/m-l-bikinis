@@ -1,6 +1,6 @@
-# mèl — headless storefront
+# Melly Girls — headless storefront
 
-Next.js 15 (App Router) + TypeScript + Tailwind CSS 4 storefront for mèl,
+Next.js 15 (App Router) + TypeScript + Tailwind CSS 4 storefront for Melly Girls,
 a US bikini/swimwear brand. Lives in the `apps/storefront` npm workspace.
 
 ## Run

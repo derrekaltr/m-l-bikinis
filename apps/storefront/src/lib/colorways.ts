@@ -1,5 +1,5 @@
 /**
- * The mèl palette. Every colorway maps to a swatch hex and a warm,
+ * The Melly Girls palette. Every colorway maps to a swatch hex and a warm,
  * sun-drenched CSS gradient used for placeholder imagery — no external
  * photography is hotlinked anywhere in the storefront.
  */
