@@ -1,4 +1,4 @@
-# Melly Girls — v1 Product Line Proposal & Tech-Pack Starter
+# mèl — v1 Product Line Proposal & Tech-Pack Starter
 
 **Prepared:** 2026-12-11 · **Market:** US DTC, retail $60–90/set · **Sizes:** XS–XL (US) · **Palette:** warm honey / amber / sand / cream · **Quality tier:** mid-to-premium (Nava Beachwear / Triangl comparable)
 

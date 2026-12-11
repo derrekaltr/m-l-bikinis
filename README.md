@@ -1,6 +1,6 @@
-# Melly Girls — Swimwear Brand
+# mèl — Swimwear Brand
 
-Melly Girls (from *mel*, "honey" in Portuguese) is a US-market bikini brand inspired by the playbook of [Nava Beachwear](https://navabeachwear.com/): influencer-led growth, precise-fit positioning, drop-style collections.
+mèl (from *mel*, "honey" in Portuguese) is a US-market bikini brand inspired by the playbook of [Nava Beachwear](https://navabeachwear.com/): influencer-led growth, precise-fit positioning, drop-style collections.
 
 ## Architecture
 
@@ -11,7 +11,7 @@ Shopify is the system of record (products, inventory, checkout, payments, US sal
 | Storefront | `apps/storefront` | 3000 | Headless Next.js storefront via the Shopify **Storefront API**; cart hands off to Shopify checkout |
 | Admin panel | `apps/admin` | 3001 | Operations dashboard via the Shopify **Admin API**: order queue, pick lists, fulfillment, Shippo shipping labels, tracking sync, inventory, customers |
 
-Both apps run in **mock mode** out of the box (no credentials needed) with seeded Melly Girls demo products and orders, so you can develop and demo before the Shopify store exists.
+Both apps run in **mock mode** out of the box (no credentials needed) with seeded mèl demo products and orders, so you can develop and demo before the Shopify store exists.
 
 ## Getting started
 
@@ -32,6 +32,6 @@ npm run dev:admin        # http://localhost:3001
 
 ## Docs
 
-- `docs/brand-playbook.md` — Nava Beachwear teardown and the Melly Girls brand strategy
+- `docs/brand-playbook.md` — Nava Beachwear teardown and the mèl brand strategy
 - `docs/product-spec.md` — v1 product line, fabrics, sizing, tech-pack template
 - `docs/manufacturers.md` — vetted manufacturer shortlist (MOQs, samples, lead times)

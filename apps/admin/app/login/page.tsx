@@ -18,7 +18,7 @@ export default async function LoginPage({ searchParams }: LoginPageProps) {
       <div className="w-full max-w-sm">
         <div className="mb-8 text-center">
           <span className="text-3xl font-semibold tracking-tight">
-            Melly Girls<span className="text-honey">.</span>
+            mèl<span className="text-honey">.</span>
           </span>
           <p className="mt-1 text-xs font-medium uppercase tracking-[0.18em] text-ink-soft">Operations</p>
         </div>

@@ -49,7 +49,7 @@
 - **Italy — Dasais Cosmetic Hub:** COSMOS-certified, MOQ 500 (directory — [Wonnda](https://wonnda.com/production-country/italy-private-label/)) **(est.)**
 - **Spain — Cosmewax (Jerez):** GMP + Ecocert (directory — [Wonnda](https://wonnda.com/production-country/spain-private-label/)) **(est.)**
 - **Latvia — Cita Lieta** (COSMOS, MOQ 500) and **Selfnamed** (no minimum, ISO 22716 factory — [selfnamed.com](https://www.selfnamed.com/en/about-us))
-- **MoCRA note:** a foreign facility making for the US must be FDA-registered with a US agent; Melly Girls remains the responsible person for listing/safety/AE duties. Add freight, duties, 6–12 week component lead times **(est.)**.
+- **MoCRA note:** a foreign facility making for the US must be FDA-registered with a US agent; mèl remains the responsible person for listing/safety/AE duties. Add freight, duties, 6–12 week component lead times **(est.)**.
 
 ## Cost scenarios (150 ml jelly; all units **(est.)** unless noted)
 

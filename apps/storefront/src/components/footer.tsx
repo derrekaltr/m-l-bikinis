@@ -63,9 +63,9 @@ export function Footer() {
         </div>
 
         <div className="rule mt-12 flex flex-col gap-3 pt-6 text-xs text-ink-soft sm:flex-row sm:items-center sm:justify-between">
-          <p className="font-display text-xl text-ink">Melly Girls</p>
+          <p className="font-display text-xl text-ink">mèl</p>
           <p>
-            &copy; {new Date().getFullYear()} Melly Girls &middot; by Mel Noleto &middot; mel means honey
+            &copy; {new Date().getFullYear()} mèl &middot; by Mel Noleto &middot; mel means honey
             &middot; made for warm water
           </p>
         </div>

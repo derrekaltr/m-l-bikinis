@@ -3,7 +3,7 @@ import { CheckoutDemo } from "@/components/checkout-demo";
 
 export const metadata: Metadata = {
   title: "Checkout (demo)",
-  description: "Demo checkout for the Melly Girls storefront in mock mode.",
+  description: "Demo checkout for the mèl storefront in mock mode.",
 };
 
 export default function CheckoutPage() {

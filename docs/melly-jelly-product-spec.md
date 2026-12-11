@@ -1,6 +1,6 @@
 # Melly Jelly — Product Concept & Packaging Design Spec (v1)
 
-**Prepared:** 2026-12-11 · **Product:** organic sun-tanning jelly (anhydrous gelled oil; cosmetic, **no SPF, no DHA**) · **Hero size:** 150 ml / 5.0 fl oz · **Target retail:** $38 · **Brand:** melly jelly by Melly Girls (lowercase, serif, honey world)
+**Prepared:** 2026-12-11 · **Product:** organic sun-tanning jelly (anhydrous gelled oil; cosmetic, **no SPF, no DHA**) · **Hero size:** 150 ml / 5.0 fl oz · **Target retail:** $38 · **Brand:** melly jelly by mèl (lowercase, serif, honey world)
 
 > Working spec for briefing contract labs and packaging suppliers. Formulation percentages, Pantone callouts, and component costs are **(est.)** until confirmed by the chosen lab and a physical TCX book. Market rationale: [melly-jelly-market-research.md](melly-jelly-market-research.md) · manufacturers: [melly-jelly-manufacturers.md](melly-jelly-manufacturers.md).
 
@@ -8,7 +8,7 @@
 
 ## 1. The product in one paragraph
 
-An amber, honey-like, translucent **jelly** — scooped from a thick glass honey-pot jar — that melts to a glow oil on warm skin. It is the blend of what's proven to sell: Vacation's gelée texture (minus the OTC-drug lane), Carroten's no-SPF tan-accelerator function (plus the organic deck it lacks), Maui Babe's browning story (minus the mineral oil), and Sol de Janeiro's luxe-gold shelf presence — unified under Melly Girls's honey identity, where **the texture literally is the brand**.
+An amber, honey-like, translucent **jelly** — scooped from a thick glass honey-pot jar — that melts to a glow oil on warm skin. It is the blend of what's proven to sell: Vacation's gelée texture (minus the OTC-drug lane), Carroten's no-SPF tan-accelerator function (plus the organic deck it lacks), Maui Babe's browning story (minus the mineral oil), and Sol de Janeiro's luxe-gold shelf presence — unified under mèl's honey identity, where **the texture literally is the brand**.
 
 ## 2. Formula direction (the brief for the lab)
 
@@ -36,8 +36,8 @@ Design philosophy: **"Apiary Modern"** — suspended gold, monastic forms, clini
 
 **Label system (180 × 120 mm wrap, front panel shown):**
 - Overline: `ORGANIC TANNING JELLY` — mono, tracked wide
-- Wordmark: **melly jelly** — Instrument Serif (or licensed equivalent), lowercase only; sub-line *by Melly Girls* in italic
-- Amber gradient "drip bar" + hexagon marks as the texture cue; ingredient line (`COLD-PRESSED COCONUT · SESAME · CARROT SEED · RAW HONEY`); batch number (`SMALL BATCH Nº 001`) continues the Melly Girls small-batch story
+- Wordmark: **melly jelly** — Instrument Serif (or licensed equivalent), lowercase only; sub-line *by mèl* in italic
+- Amber gradient "drip bar" + hexagon marks as the texture cue; ingredient line (`COLD-PRESSED COCONUT · SESAME · CARROT SEED · RAW HONEY`); batch number (`SMALL BATCH Nº 001`) continues the mèl small-batch story
 - **Side panel must carry the 21 CFR 740.19 warning verbatim** (§4 below); front carries the pointer line
 - Palette (confirm vs TCX book, all **(est.)**): Propolis 19-1217 · Burnt 18-1048 · Amber 16-1139 · **Honey 16-0946 (brand hero, shared with swim line)** · Nectar 13-0935 · Cream 11-0604
 

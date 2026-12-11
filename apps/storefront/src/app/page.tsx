@@ -25,7 +25,7 @@ export default async function HomePage() {
         />
         <div className="relative mx-auto flex max-w-6xl flex-col items-start px-5 py-24 sm:px-8 sm:py-32 lg:py-40">
           <p className="eyebrow mb-5 text-honey-deep">
-            Melly Girls &middot; by Mel Noleto
+            mèl &middot; by Mel Noleto
           </p>
           <h1 className="max-w-3xl font-display text-5xl leading-[1.05] text-ink sm:text-6xl lg:text-7xl">
             Swim in the color of
@@ -142,7 +142,7 @@ export default async function HomePage() {
               We only make swim. We only make it in honey.
             </h2>
             <p className="mt-5 text-sm leading-relaxed text-ink-soft sm:text-base">
-              Melly Girls began with a single bolt of amber lycra and a stubborn idea:
+              mèl began with a single bolt of amber lycra and a stubborn idea:
               that a bikini should be drafted with the same care as a tailored
               jacket. We release small, numbered drops instead of endless
               seasons — when a colorway sells through, it rests until the

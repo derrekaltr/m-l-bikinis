@@ -79,7 +79,7 @@ export const mockProducts: Product[] = [
     colorways: ["Honey", "Cacao"],
     tags: ["set", "featured"],
     description:
-      "Our signature two-piece: a fixed triangle top with hand-finished seams and a tie-side brief that sits exactly where you knot it. Cut from double-lined, crinkle-free matte lycra that holds its shape in and out of the water. The set that started Melly Girls — drafted eleven times before we let it leave the studio.",
+      "Our signature two-piece: a fixed triangle top with hand-finished seams and a tie-side brief that sits exactly where you knot it. Cut from double-lined, crinkle-free matte lycra that holds its shape in and out of the water. The set that started mèl — drafted eleven times before we let it leave the studio.",
     fitNotes:
       "True to size. The top offers light, moulded support without padding bulk; ties at the neck and back let you set the lift. Brief is mid-coverage with a gentle high-cut leg. Between sizes? Size down in the top, stay true in the brief.",
     soldOut: ["Cacao/XS"],
@@ -91,7 +91,7 @@ export const mockProducts: Product[] = [
     colorways: ["Shell", "Honey"],
     tags: ["top"],
     description:
-      "A balconette-inspired swim top with a soft underwire channel and wide-set straps, built for women who want real structure at the beach. The band is cut on the cross-grain so it anchors without digging. Pairs with any Melly Girls bottom — we drafted it to mix.",
+      "A balconette-inspired swim top with a soft underwire channel and wide-set straps, built for women who want real structure at the beach. The band is cut on the cross-grain so it anchors without digging. Pairs with any mèl bottom — we drafted it to mix.",
     fitNotes:
       "Supportive through D cups. The underwire is encased in brushed lining so it never touches skin. If you usually wear two band sizes, choose the smaller — the cross-grain band relaxes about half a size with wear.",
   }),

@@ -6,7 +6,7 @@ import { gradientFor } from "@/lib/colorways";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "The story of Melly Girls — a US swimwear label built around one palette, precise grading, and small numbered drops.",
+    "The story of mèl — a US swimwear label built around one palette, precise grading, and small numbered drops.",
 };
 
 export default function AboutPage() {
@@ -16,7 +16,7 @@ export default function AboutPage() {
         <div className="mx-auto max-w-6xl px-5 py-24 sm:px-8">
           <p className="eyebrow mb-4 text-honey-deep">Our story</p>
           <h1 className="max-w-3xl font-display text-5xl leading-[1.05] text-ink sm:text-6xl">
-            Melly Girls is Portuguese for honey. It&rsquo;s also a standard.
+            mèl is Portuguese for honey. It&rsquo;s also a standard.
           </h1>
         </div>
       </section>
@@ -35,7 +35,7 @@ export default function AboutPage() {
           </div>
           <div className="space-y-6 text-[0.95rem] leading-relaxed text-ink-soft">
             <p className="font-display text-2xl leading-snug text-ink">
-              We started Melly Girls because the swimwear we loved to look at was never
+              We started mèl because the swimwear we loved to look at was never
               the swimwear that fit.
             </p>
             <p>
@@ -46,7 +46,7 @@ export default function AboutPage() {
               off. So we don&rsquo;t do it that way.
             </p>
             <p>
-              Every Melly Girls style is drafted and re-drafted on fit models at every
+              Every mèl style is drafted and re-drafted on fit models at every
               size we sell, XS through XL. The rise is graded independently of
               the width. Strap lengths, cup depth and leg lines are adjusted
               size by size, by hand, the way a tailor would. No pattern leaves

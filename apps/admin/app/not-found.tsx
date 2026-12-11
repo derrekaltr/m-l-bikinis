@@ -4,7 +4,7 @@ export default function NotFound() {
   return (
     <main className="flex min-h-screen flex-col items-center justify-center gap-3 px-4 text-center">
       <p className="text-2xl font-semibold tracking-tight">
-        Melly Girls<span className="text-honey">.</span>
+        mèl<span className="text-honey">.</span>
       </p>
       <h1 className="text-lg font-semibold">Page not found</h1>
       <p className="text-sm text-ink-soft">That order or page doesn&rsquo;t exist (or was removed).</p>

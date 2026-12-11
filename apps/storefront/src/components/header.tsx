@@ -27,9 +27,9 @@ export function Header() {
         <Link
           href="/"
           className="font-display text-3xl font-medium tracking-wide text-ink"
-          aria-label="Melly Girls — home"
+          aria-label="mèl — home"
         >
-          Melly Girls
+          mèl
         </Link>
         <div className="flex items-center justify-end">
           <CartCount />

@@ -16,7 +16,7 @@ This Operating Agreement (this "Agreement") of **Mel Swim LLC**, a Wyoming limit
 
 **1.1 Formation.** The Company was (or will be) formed as a limited liability company under the Wyoming Limited Liability Company Act, Wyo. Stat. § 17-29-101 et seq. (the "Act"), by the filing of Articles of Organization with the Wyoming Secretary of State on ____________, 20___ (the "Filing Date"). The rights and obligations of the Member and the affairs of the Company shall be governed first by this Agreement and then by the Act. To the extent this Agreement conflicts with any non-mandatory provision of the Act, this Agreement controls.
 
-**1.2 Name.** The name of the Company is **Mel Swim LLC**. The Company may conduct business under the trade name **"Melly Girls"** or any other fictitious or trade name the Member selects, subject to any required trade-name or DBA registrations in jurisdictions where the Company operates (including Florida).
+**1.2 Name.** The name of the Company is **Mel Swim LLC**. The Company may conduct business under the trade name **"mèl"** or any other fictitious or trade name the Member selects, subject to any required trade-name or DBA registrations in jurisdictions where the Company operates (including Florida).
 
 **1.3 Registered Agent and Office.** The Company's registered agent in Wyoming is:
 
@@ -31,7 +31,7 @@ The Member may change the registered agent or registered office at any time by f
 
 ## 2. Purpose
 
-**2.1 Purpose.** The purpose of the Company is to own and operate a direct-to-consumer swimwear brand under the mark "Melly Girls," including designing, sourcing, marketing, and selling swimwear and related apparel and accessories online (including through the Shopify platform and other sales channels), and to engage in any other lawful business permitted under the Act.
+**2.1 Purpose.** The purpose of the Company is to own and operate a direct-to-consumer swimwear brand under the mark "mèl," including designing, sourcing, marketing, and selling swimwear and related apparel and accessories online (including through the Shopify platform and other sales channels), and to engage in any other lawful business permitted under the Act.
 
 **2.2 Powers.** The Company has all powers necessary or convenient to carry out its purposes, including the power to contract, open and maintain bank and payment-processing accounts, own and license intellectual property, hire employees and contractors, and borrow money.
 
@@ -88,7 +88,7 @@ To preserve the Company's status as an entity separate from the Member and to su
 
 **7.2 Separate Records.** Maintain books, records, and financial statements separate from those of the Member, including records of contributions, distributions, and material Company decisions.
 
-**7.3 Conduct Business in Company Name.** Hold itself out to the public, vendors, customers, and platforms (including Shopify, payment processors, and shipping carriers) under the Company's legal name or registered trade names; enter into contracts in the Company's name; and maintain Company-owned assets (including the "Melly Girls" brand, domain names, social media accounts, and inventory) titled in the Company's name.
+**7.3 Conduct Business in Company Name.** Hold itself out to the public, vendors, customers, and platforms (including Shopify, payment processors, and shipping carriers) under the Company's legal name or registered trade names; enter into contracts in the Company's name; and maintain Company-owned assets (including the "mèl" brand, domain names, social media accounts, and inventory) titled in the Company's name.
 
 **7.4 Adequate Capitalization.** Maintain capital and insurance reasonably adequate for the Company's business, including (as appropriate) general liability and product liability coverage for swimwear sold to consumers.
 
@@ -179,4 +179,4 @@ Date: ______________________________
 - **Wyoming annual report:** Due annually on the first day of the anniversary month of formation, with the annual license tax (minimum $60).
 - **EIN and banking:** Obtain the EIN after formation, then open the Company bank account and connect Shopify/Shopify Payments payouts to that account only.
 - **S-corp timing:** If electing S-corp status later, Form 2553 generally must be filed within 2 months and 15 days of the start of the tax year the election is to take effect; payroll for the Member becomes mandatory.
-- **DBA:** If selling as "Melly Girls," check whether a trade name registration is needed in Wyoming and/or a fictitious name registration in Florida.
+- **DBA:** If selling as "mèl," check whether a trade name registration is needed in Wyoming and/or a fictitious name registration in Florida.

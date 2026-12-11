@@ -40,7 +40,7 @@ export default async function PickListPage({ params }: PickListProps) {
 
       <header className="flex items-start justify-between border-b-2 border-ink pb-4">
         <div>
-          <p className="text-2xl font-semibold tracking-tight">Melly Girls</p>
+          <p className="text-2xl font-semibold tracking-tight">mèl</p>
           <p className="text-xs font-medium uppercase tracking-[0.18em] text-ink-soft">Pick list</p>
         </div>
         <div className="text-right text-sm">
@@ -104,7 +104,7 @@ export default async function PickListPage({ params }: PickListProps) {
 
       <footer className="mt-8 text-xs text-ink-soft">
         <p>Packed by: ______________________ Date: ______________</p>
-        <p className="mt-2">Melly Girls Swim — thank you for packing with care.</p>
+        <p className="mt-2">mèl Swim — thank you for packing with care.</p>
       </footer>
     </main>
   );

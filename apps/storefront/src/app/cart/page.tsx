@@ -3,7 +3,7 @@ import { CartView } from "@/components/cart-view";
 
 export const metadata: Metadata = {
   title: "Cart",
-  description: "Your Melly Girls cart.",
+  description: "Your mèl cart.",
 };
 
 export default function CartPage() {

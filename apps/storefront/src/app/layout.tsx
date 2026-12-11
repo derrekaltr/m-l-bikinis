@@ -18,11 +18,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Melly Girls — swim cut like it was sewn for you",
-    template: "%s · Melly Girls",
+    default: "mèl — swim cut like it was sewn for you",
+    template: "%s · mèl",
   },
   description:
-    "Melly Girls is the swimwear label by Brazilian influencer Mel Noleto. Small drops, shapewear-grade fit, double-lined matte lycra — bikinis made to fit like they were sewn for you.",
+    "mèl is the swimwear label by Brazilian influencer Mel Noleto. Small drops, shapewear-grade fit, double-lined matte lycra — bikinis made to fit like they were sewn for you.",
 };
 
 export default function RootLayout({
