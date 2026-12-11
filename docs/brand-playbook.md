@@ -146,36 +146,40 @@ Nava's own economics for reference: BR flat ~US$33/set **(estimate at current FX
 | Limited-edition accessory (cap) | Honey-themed merch: claw clip, towel, SPF lip honey collab potential |
 | Handmade/limited-run brand story | Substantiate it visibly (BTS sewing content, batch numbers) — don't just claim it in a meta tag |
 
-### Launch content strategy without an influencer founder
-Nava's engine is a 14M-follower founder; Melly Girls must synthesize reach:
-1. **Months 0–2 (pre-launch):** build @mel.swim TikTok as a "building a bikini brand from scratch" founder diary — factory visits, fit trials, colorway votes. Founder-led BTS converts even with zero prior audience; the build-in-public format is the cold-start substitute for fame.
-2. **Seeding:** gift 50–100 micro creators (10K–100K, warm-aesthetic niches: golden-hour photography, Latina/Brazilian-American beach culture, Pilates/beach sport) with both sizes of their split fit — the split-size mechanic itself is seedable content.
-3. **Faces of Melly Girls:** sign 3–5 creators (50K–500K) to ambassador deals; **name the first silhouettes/colorways after them** (the Nava mechanic, distributed). Give them affiliate codes and real input on colorways so the "her bikini" story is true.
-4. **Launch:** one drop, genuinely limited (e.g., 300 sets), waitlist-gated; sellout becomes the first proof point. TikTok Shop on from day one (swim try-on converts there), Spark Ads on the top 3 seeded videos.
-5. **Cadence:** 1 colorway drop/month, 1 ambassador style/quarter; repost all UGC; photo-review incentive ($10 credit) to build the social proof moat Nava lacks.
+### Launch content strategy — the Mel Noleto activation plan
+*Superseded 2026-12-11: the brand now HAS an influencer founder — Mel Noleto (@nmellyy, ~607K IG, 192K YouTube, TikTok TBC ~1.3M). Full research in `docs/mel-noleto-profile.md`. The eight plays below are team-confirmed, including the friendships (Sophie, Anya, Anllela) the public research couldn't verify.*
+
+1. **"Oii amigas" → "Oi, Melly girls."** Adopt the fan-made #mellygirls tag officially (credit the fans who coined it; repost @nmellygirl and clip accounts). Convert Mel's existing Discord into the founding-member waitlist: members get first access to drop #1.
+2. **"PAPO BIQUÍNI."** Spin Mel's proven "PAPO CALCINHA" girl-talk franchise (195–236K views/ep) into the fit-education engine: tan lines, split sizing ("top M, bottom G"), adjustability, body talk. The rename itself is an announcement post.
+3. **Founder diary on YouTube, bilingual.** "Montando minha marca de biquíni em Miami" vlog series in her VLOGÃO style — factory visits, fit trials, colorway votes — with English subtitles as the first bridge to US audiences. Long-form YouTube is where a $98 considered purchase gets justified.
+4. **The manifestation arc as campaign.** *"Eu manifestei a América. Agora, a Melly Girls."* Launch colorway named **"Impossível"** (from her course "Alcance o Impossível"), seeded first to her course buyers — an already-paying superfan list — as the first 100 sets.
+5. **Friends become silhouettes** (friendships team-confirmed). Nava's styles-named-after-women mechanic: colorways/silhouettes named for Sophie and Anya, each launched with that friend's try-on content. Sophie's fast-growing Brazil audience carries Brazil/diaspora reach; an Anllela-angle fitness colorway is the single largest reach event available. Next step: collect their handles + audience sizes to size each play.
+6. **Podcast with Sophie = the brand's media arm.** Launch 4–6 weeks before drop #1 as "duas brasileiras na América"; episode 1 doubles as the brand origin announcement, and the brand stays an ongoing storyline rather than an ad.
+7. **Art Basel booth (confirmed via John at Jeff Alman's party) as content set, not sales channel.** Film the build, the "Melly girls IRL" meetup, and a golden-hour shimmer look; KPIs are UGC and waitlist signups. Bank footage for a Miami Swim Week (July) pitch.
+8. **Diaspora-first paid.** Her moving-company sponsorship proves her audience includes Brazilians relocating to the US. Spark Ads on her try-on posts targeted at Portuguese speakers in Miami/Orlando/Boston/Atlanta — plus Brazil-only ads carrying the Brazilian-discount offer (location-based pricing, per the team decision; US audiences never see that ad).
+
+**Pre-launch hygiene (from the risk review):** sunset the Fashion Nova affiliate before any brand teaser (fast-fashion signal vs. luxury positioning); decide the official stance on her nightclub-era transparency content before press can frame it first; keep Melly Girls legally and narratively separate from the moving-to-USA guide business; pull first-party IG/TikTok analytics before quoting reach numbers anywhere.
 
 ### What Melly Girls should do (section rollup)
-Price flat at $98/set, manufacture small-batch to make "handmade, perfect fit" true, copy Nava's silhouette-depth and split-size mechanics, invert their weaknesses (inclusivity, reviews, exchanges, PDP depth), and replace the mega-founder with a build-in-public founder diary plus a named-creator collective.
+Price flat at $98/set, manufacture small-batch to make "handmade, perfect fit" true, copy Nava's silhouette-depth and split-size mechanics, invert their weaknesses (inclusivity, reviews, exchanges, PDP depth), and run the launch through Mel's own audience: her formats, her manifestation story, her friends as silhouettes, her fans as the founding Melly girls.
 
 ---
 
 ## 7. Name, Domain & Handle Strategy
 
-**Caveats first:** availability below was **not formally checked** (no registrar/USPTO lookups performed) — these are naming patterns and candidates, not clearances. Do not purchase without a trademark search; "Mel/Melly Girls" is a common personal name, so clearance risk is real but no direct **bikini-brand** conflict surfaced in searches (closest neighbors: luxury brand [Melissa Odabash](https://us.odabash.com/pages/about-us) and a Maygel Coronel style called "Melo" — both distinct; [search results](https://purewow.com/fashion/best-swimwear-brands)).
+*Rewritten 2026-12-11 for the final name "Melly Girls."*
 
-**Diacritic rule:** "Melly Girls" with the accent is a display-layer asset only (logo, packaging, social display names). Domains and handles must work accentless — pick a two-word compound so "mel" stays ownable:
+**Caveats first:** availability was **not formally checked** (no registrar/USPTO lookups performed). Clearance risk is real and now **specific**: two existing swim uses of "Melly" surfaced — Skatie's "Melly bottom" style ([skatie.com](https://skatie.com/products/melly-bottom-cola)) and the brand Melly & Rose ([thingtesting](https://thingtesting.com/brands/melly-and-rose)) — so a **class 25 trademark screen is urgent and should precede packaging or paid media**. The broader "Melly" search space is also crowded/partly toxic (rapper YNW Melly dominates it), making branded-search SEO ("melly girls swim", "melly girls bikini") an early investment, not an afterthought.
 
 | Pattern | Domain candidates | Handle candidates |
 |---|---|---|
-| Category compound (recommended) | **melswim.com**, melswimwear.com, melbikinis.com | **@mel.swim**, @melswim, @melbikinis |
-| Commerce prefix | shopmel.us, shopmelswim.com, wearmel.com | @shopmel.swim, @wearmel |
-| Identity phrase | inhermel.com, melgoldenhour.com | @mel.goldenhour |
-| Honey tie-in (strongest differentiation) | **melhoney.com**, melbyhoney.com, honeybymel.com | **@mel.honey**, @melhoneyswim |
-| Geographic | melswim.us, melswimusa.com | @melswimusa |
+| Exact (first choice) | **mellygirls.com**, mellygirls.shop, mellygirls.us | **@mellygirls**, @melly.girls |
+| Category compound | mellygirlsswim.com, shopmellygirls.com | @mellygirlsswim, @shopmellygirls |
+| Founder tie-in | mellybynoleto.com | @melly.bymel |
 
-**Recommendation:** primary = **melswim.com + @mel.swim** (matching, short, category-clear; mirrors Nava's handle pattern @nava.beachwear). Fallback if taken: **melhoney.com / @mel.honey** — arguably better long-term because it encodes the brand story and is far less likely to be squatted. Register the .com, .us, and .shop variants of whichever wins, keep TikTok/IG/Pinterest handles identical, and file a USPTO search on "Melly Girls" in class 25 before spending on packaging.
+**Recommendation:** primary = **mellygirls.com + @mellygirls** everywhere, mirroring the fan tag #mellygirls that already exists organically ([TikTok](https://www.tiktok.com/tag/nmelly)). Mel's personal handles (@nmellyy / @nmelly) stay personal; the brand gets its own accounts, cross-promoted from hers. Register .com/.us/.shop variants, and consider quietly acquiring or partnering with the fan account @nmellygirl rather than displacing it.
 
-**What Melly Girls should do:** run real-time availability checks on melswim.com, melhoney.com, @mel.swim, and @mel.honey this week; commission a class 25 trademark screen; lock identical handles across TikTok/IG/Pinterest/YouTube before any public teaser.
+**What Melly Girls should do:** check mellygirls.com and @mellygirls on TikTok/IG/Pinterest/YouTube this week and lock identical handles before any public teaser; commission the class 25 screen immediately (two existing "Melly" swim uses raise the stakes); confirm Mel's real TikTok handle and pull first-party analytics so reach claims are citable.
 
 ---
 
